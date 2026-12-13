@@ -1,3 +1,4 @@
 Hello, World! we are learning git for the first time 
 I am making some changes in this file 
 Adding new line from remote/git.
+Hi Everyone
